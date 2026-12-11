@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:14:39.424Z",
+  "generated_at": "2026-12-11T01:25:01.101Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -120,6 +120,19 @@
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-11T01:14:38.750Z",
       "last_pushed_at": "2026-12-11T01:14:38.750Z"
+    },
+    "problem:78": {
+      "kind": "problem",
+      "id": "78",
+      "title": "Descriptive Statistics Calculator",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/78",
+      "path": "problems/0078-descriptive-statistics-calculator",
+      "first_solved_at": "2026-12-11T01:25:00.082Z",
+      "last_pushed_at": "2026-12-11T01:25:00.082Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
