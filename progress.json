@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:04:58.529Z",
+  "generated_at": "2026-12-12T01:42:15.484Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -170,6 +170,19 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-12-11T03:04:57.799Z",
       "last_pushed_at": "2026-12-11T03:04:57.799Z"
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-12-12T01:42:15.482Z",
+      "last_pushed_at": "2026-12-12T01:42:15.482Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
