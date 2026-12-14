@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:14:31.434Z",
+  "generated_at": "2026-12-14T04:17:56.420Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -385,6 +385,19 @@
       "path": "problems/0195-matrix-determinant-trace",
       "first_solved_at": "2026-12-14T04:14:31.744Z",
       "last_pushed_at": "2026-12-14T04:14:31.744Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-12-14T04:17:57.059Z",
+      "last_pushed_at": "2026-12-14T04:17:57.059Z",
       "language": "python",
       "lines": 20
     }
