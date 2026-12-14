@@ -11,10 +11,15 @@ def inverse_2x2(matrix: list[list[float]]) -> list[list[float]] | None:
         (i.e., determinant equals zero)
     """
     matrix = np.array(matrix)
-
-    try:
-        result = np.linalg.inv(matrix)
-    except:
-        result = None
-
-    return result
+    det = (matrix[0,0]*matrix[1,1] ) - (matrix[0,1]*matrix[1,0] )
+    matrix_inv = np.zeros(matrix.shape)
+    if det == 0:
+        return None
+    
+    else:
+        matrix_inv[0,0] = matrix[1,1]
+        matrix_inv[0,1] = -matrix[0,1]
+        matrix_inv[1,0] = -matrix[1,0]
+        matrix_inv[1,1] = matrix[0,0]
+        matrix_inv = matrix_inv/det
+        return matrix_inv
