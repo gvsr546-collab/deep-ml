@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:08:10.819Z",
+  "generated_at": "2026-12-15T03:33:47.417Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -448,6 +448,17 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-14T11:08:09.989Z",
       "last_pushed_at": "2026-12-14T11:08:09.989Z"
+    },
+    "math:34": {
+      "kind": "math",
+      "id": "34",
+      "title": "Least Squares and the Normal Equations",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/34",
+      "path": "math/0034-least-squares-and-the-normal-equations",
+      "first_solved_at": "2026-12-15T03:33:48.601Z",
+      "last_pushed_at": "2026-12-15T03:33:48.601Z"
     }
   }
 }
