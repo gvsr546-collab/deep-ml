@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:22:57.408Z",
+  "generated_at": "2026-12-19T04:28:15.292Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -568,6 +568,19 @@
       "path": "math/0049-pca-via-covariance-eigendecomposition",
       "first_solved_at": "2026-12-16T02:22:58.929Z",
       "last_pushed_at": "2026-12-16T02:22:58.929Z"
+    },
+    "problem:12": {
+      "kind": "problem",
+      "id": "12",
+      "title": "Singular Value Decomposition (SVD) of 2x2 Matrix",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/12",
+      "path": "problems/0012-singular-value-decomposition-svd-of-2x2-matrix",
+      "first_solved_at": "2026-12-19T04:28:19.097Z",
+      "last_pushed_at": "2026-12-19T04:28:19.097Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }
