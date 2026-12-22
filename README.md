@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 32 problems · 0 labs · 15 math · 1 intuition
+**49** solved · 33 problems · 0 labs · 15 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dummy Regressor Baseline](https://www.deep-ml.com/problems/848) | medium | 2026-12-12 | [solution](problems/0848-dummy-regressor-baseline) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-12-14 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-10 | [solution](problems/0009-matrix-times-matrix) |
+| [Stochastic Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/802) | medium | 2026-12-22 | [solution](problems/0802-stochastic-gradient-descent-step-for-linear-regression) |
 | [Singular Value Decomposition (SVD) of 2x2 Matrix](https://www.deep-ml.com/problems/12) | hard | 2026-12-19 | [solution](problems/0012-singular-value-decomposition-svd-of-2x2-matrix) |
 
 ## Math
