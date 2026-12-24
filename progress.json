@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:08:10.042Z",
+  "generated_at": "2026-12-24T08:49:29.131Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -722,6 +722,17 @@
       "last_pushed_at": "2026-12-23T01:08:09.269Z",
       "language": "python",
       "lines": 38
+    },
+    "math:6": {
+      "kind": "math",
+      "id": "6",
+      "title": "Optimization: Convexity and Critical Points",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/6",
+      "path": "math/0006-optimization-convexity-and-critical-points",
+      "first_solved_at": "2026-12-24T08:49:28.230Z",
+      "last_pushed_at": "2026-12-24T08:49:28.230Z"
     }
   }
 }
