@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:49:29.131Z",
+  "generated_at": "2026-12-25T11:58:46.028Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -733,6 +733,17 @@
       "path": "math/0006-optimization-convexity-and-critical-points",
       "first_solved_at": "2026-12-24T08:49:28.230Z",
       "last_pushed_at": "2026-12-24T08:49:28.230Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-12-25T11:58:45.284Z",
+      "last_pushed_at": "2026-12-25T11:58:45.284Z"
     }
   }
 }
